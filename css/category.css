@@ -1,0 +1,223 @@
+/* =========================
+   CATEGORY HERO
+========================= */
+.category-hero {
+  background-color: #ffffff;
+  height: 502px;
+}
+
+.category-hero__inner {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-top: 32px;
+  padding-bottom: 48px;
+}
+
+.category-hero__title {
+  font-size: 64px;
+  font-weight: 900;
+}
+
+/* =========================
+   BREADCRUMB
+========================= */
+.breadcrumb__list {
+  list-style: none;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.breadcrumb__item {
+  font-size: 14px;
+  color: #000000;
+}
+
+.breadcrumb__item::after {
+  content: ">";
+  margin-left: 8px;
+  opacity: 0.4;
+}
+
+.breadcrumb__item--active::after {
+  content: "";
+}
+
+.breadcrumb__link {
+  text-decoration: none;
+  color: #000000;
+  opacity: 0.6;
+}
+
+.breadcrumb__link:hover {
+  opacity: 1;
+}
+
+/* =========================
+   CATEGORY
+========================= */
+.category {
+  padding: 48px 0 64px;
+}
+
+.category__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+/* =========================
+   TOOLBAR
+========================= */
+.category__toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.category__filters {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.category__sort {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.category__sort-label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.category__sort-select {
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  border: 1.5px solid #000000;
+  border-radius: 24px;
+  background-color: #ffffff;
+  cursor: pointer;
+  appearance: none;
+  padding-right: 32px;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.category__sort-select:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.category__count {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* =========================
+   FILTERS
+========================= */
+.filter {
+  position: relative;
+}
+
+.filter__toggle {
+  list-style: none;
+  padding: 8px 20px;
+  border: 1.5px solid #000000;
+  border-radius: 24px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  background-color: #ffffff;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.filter__toggle::-webkit-details-marker {
+  display: none; /* saca el triángulo por defecto */
+}
+
+.filter[open] .filter__toggle,
+.filter__toggle:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/* menú desplegable */
+.filter__list {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  list-style: none;
+  background-color: #000000;
+  border-radius: 12px;
+  padding: 8px 0;
+  z-index: 10;
+  min-width: 180px;
+}
+
+.filter__item {
+  padding: 10px 20px;
+  font-size: 14px;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.filter__item label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.filter__item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* filtro precio */
+.filter__price {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #000000;
+  border-radius: 12px;
+  padding: 16px 20px;
+  z-index: 10;
+}
+
+.filter__price span {
+  color: #ffffff;
+}
+
+.filter__price-input {
+  width: 90px;
+  padding: 6px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  background-color: transparent;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.filter__price-input::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+/* =========================
+   CATEGORY GRID
+========================= */
+.category__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}

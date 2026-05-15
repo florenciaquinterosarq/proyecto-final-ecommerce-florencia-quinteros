@@ -1,0 +1,763 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music Store</title>
+    <link rel="icon" type="image/svg+xml" href="img/ui/favicon.svg" />
+    <!-- font family -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Oswald:wght@400;500;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- estilos -->
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <!--BODY-->
+  <body>
+    <!-- =============================
+     BLOCK: topbar
+     ============================= -->
+    <div class="topbar">
+      <!-- LAYOUT: flex row -->
+      <div class="container topbar__inner">
+        <!-- ELEMENT: social media -->
+        <div class="topbar__social">
+          <a class="topbar__social-link" href="#" aria-label="Instagram">
+            <img
+              src="img/ui/icon-instagram.svg"
+              alt="Instagram icon"
+              aria-hidden="true"
+            />
+          </a>
+          <a class="topbar__social-link" href="#" aria-label="Tiktok">
+            <img
+              src="img/ui/icon-tiktok.svg"
+              alt="Tiktok icon"
+              aria-hidden="true"
+            />
+          </a>
+          <a class="topbar__social-link" href="#" aria-label="Facebook">
+            <img
+              src="img/ui/icon-facebook.svg"
+              alt="Facebook icon"
+              aria-hidden="true"
+            />
+          </a>
+          <a class="topbar__social-link" href="#" aria-label="Whatsapp">
+            <img
+              src="img/ui/icon-whatsapp.svg"
+              alt="Whatsapp icon"
+              aria-hidden="true"
+            />
+          </a>
+        </div>
+
+        <!-- ELEMENT: announcements -->
+        <p class="topbar__promo">
+          LOREM IPSUM — <strong>30% OFF</strong> Lorem ipsum dolor sit.
+        </p>
+      </div>
+    </div>
+
+    <!-- =============================
+     BLOCK: header
+     ============================= -->
+    <header class="header">
+      <!-- LAYOUT: flex row -->
+      <div class="container header__inner">
+        <!-- ELEMENT: logo -->
+        <div class="header__logo">
+          <a href="index.html">
+            <img src="img/ui/logo.png" alt="Music Store" />
+          </a>
+        </div>
+
+        <!-- ELEMENT: nav -->
+        <nav class="header__nav" aria-label="Navegación principal">
+          <ul class="header__nav-list">
+            <li class="header__nav-item">
+              <a class="header__nav-link" href="#">Música</a>
+            </li>
+            <li class="header__nav-item">
+              <a class="header__nav-link" href="#">Géneros</a>
+            </li>
+            <li class="header__nav-item">
+              <a class="header__nav-link" href="#">Nosotros</a>
+            </li>
+            <li class="header__nav-item">
+              <a class="header__nav-link" href="#">Ayuda</a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- ELEMENT: icons -->
+        <div class="header__icons">
+          <a class="header__icon-link" href="#" aria-label="Buscar">
+            <img src="img/ui/icon-search.png" alt="" aria-hidden="true" />
+          </a>
+          <a class="header__icon-link" href="#" aria-label="Mi cuenta">
+            <img src="img/ui/icon-account.png" alt="" aria-hidden="true" />
+          </a>
+          <a class="header__icon-link" href="#" aria-label="Carrito">
+            <img src="img/ui/icon-shop.png" alt="" aria-hidden="true" />
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!--MAIN-->
+    <main>
+      <!-- =============================
+     BLOCK: hero
+     NOTE: convertir en carrusel con JS
+     ============================= -->
+      <section class="hero">
+        <a class="hero__btn" href="pages/product-music.html"
+          >Preventa exclusiva</a
+        >
+      </section>
+
+      <!-- =============================
+     BLOCK: formats
+     ============================= -->
+      <section class="formats">
+        <!-- LAYOUT: flex column -->
+        <div class="container formats__inner">
+          <!-- ELEMENT: header -->
+          <header class="formats__header">
+            <h2 class="formats__title">EXPLORAR FORMATOS</h2>
+          </header>
+
+          <!-- ELEMENT: grid -->
+          <div class="formats__grid">
+            <!-- BLOCK: card -->
+            <article class="format-card">
+              <a class="format-card__link" href="pages/category-music.html">
+                <figure class="format-card__figure">
+                  <img
+                    class="format-card__image"
+                    src="img/formats/vinilo.png"
+                    alt="Vinilo"
+                  />
+                  <figcaption class="format-card__name">CD</figcaption>
+                </figure>
+              </a>
+            </article>
+
+            <article class="format-card">
+              <a class="format-card__link" href="pages/category-music.html">
+                <figure class="format-card__figure">
+                  <img
+                    class="format-card__image"
+                    src="img/formats/cd.png"
+                    alt="CD"
+                  />
+                  <figcaption class="format-card__name">Vinilo</figcaption>
+                </figure>
+              </a>
+            </article>
+
+            <article class="format-card">
+              <a class="format-card__link" href="pages/category-music.html">
+                <figure class="format-card__figure">
+                  <img
+                    class="format-card__image"
+                    src="img/formats/boxset.png"
+                    alt="Boxset"
+                  />
+                  <figcaption class="format-card__name">Boxset</figcaption>
+                </figure>
+              </a>
+            </article>
+
+            <article class="format-card">
+              <a class="format-card__link" href="pages/category-music.html">
+                <figure class="format-card__figure">
+                  <img
+                    class="format-card__image"
+                    src="img/formats/dvd-bluray.png"
+                    alt="DVD & Blu-ray"
+                  />
+                  <figcaption class="format-card__name">
+                    DVD & Blu-ray
+                  </figcaption>
+                </figure>
+              </a>
+            </article>
+          </div>
+
+          <!-- ELEMENT: btn/flex-end -->
+          <a class="formats__btn" href="pages/category-music.html">Ver todo</a>
+        </div>
+      </section>
+
+      <!-- =============================
+     BLOCK: products
+     NOTE: convertir en carrusel con JS
+     ============================= -->
+      <section class="products">
+        <!-- LAYOUT: flex column -->
+        <div class="container products__inner">
+          <!-- ELEMENT: header de sección -->
+          <header class="products__header">
+            <div class="products__title">
+              <p class="products__subtitle">Lo nuevo</p>
+              <h2 class="products__title">ÚLTIMOS LANZAMIENTOS</h2>
+            </div>
+            <div class="products__controls">
+              <button
+                class="products__arrow products__arrow--prev"
+                aria-label="Anterior"
+              >
+                &#8249;
+              </button>
+              <button
+                class="products__arrow products__arrow--next"
+                aria-label="Siguiente"
+              >
+                &#8250;
+              </button>
+            </div>
+          </header>
+
+          <!-- ELEMENT: grid -->
+          <div class="products__grid">
+            <!-- BLOCK: card -->
+            <article class="card">
+              <a class="card__link" href="pages/product-music.html">
+                <figure class="card__figure">
+                  <img
+                    class="card__image"
+                    src="img/products/product-music/product-cover.png"
+                    alt="Nombre del álbum CD"
+                  />
+                  <span class="card__badge card__badge--new">Nuevo</span>
+                </figure>
+                <p class="card__title">Nombre del álbum CD</p>
+                <p class="card__artist">Nombre del artista</p>
+                <p class="card__price">$100.000</p>
+              </a>
+            </article>
+
+            <article class="card">
+              <a class="card__link" href="pages/product-music.html">
+                <figure class="card__figure">
+                  <img
+                    class="card__image"
+                    src="img/products/product-music/product-cover.png"
+                    alt="Nombre del álbum CD"
+                  />
+                </figure>
+                <p class="card__title">Nombre del álbum CD</p>
+                <p class="card__artist">Nombre del artista</p>
+                <p class="card__price">$100.000</p>
+              </a>
+            </article>
+
+            <article class="card">
+              <a class="card__link" href="pages/product-music.html">
+                <figure class="card__figure">
+                  <img
+                    class="card__image"
+                    src="img/products/product-music/product-cover.png"
+                    alt="Nombre del álbum CD"
+                  />
+                </figure>
+                <p class="card__title">Nombre del álbum CD</p>
+                <p class="card__artist">Nombre del artista</p>
+                <p class="card__price">$100.000</p>
+              </a>
+            </article>
+
+            <article class="card">
+              <a class="card__link" href="pages/product-music.html">
+                <figure class="card__figure">
+                  <img
+                    class="card__image"
+                    src="img/products/product-music/product-cover.png"
+                    alt="Nombre del álbum CD"
+                  />
+                </figure>
+                <p class="card__title">Nombre del álbum CD</p>
+                <p class="card__artist">Nombre del artista</p>
+                <p class="card__price">$100.000</p>
+              </a>
+            </article>
+          </div>
+
+          <!-- ELEMENT: btn/flex-end -->
+          <a class="products__btn" href="pages/category-music.html">Ver todo</a>
+        </div>
+      </section>
+
+      <!-- =============================
+     BLOCK: products
+     MODIFIER: --gray (fondo gris)
+     NOTE: convertir en carrusel con JS
+     ============================= -->
+      <section class="products products--gray">
+        <!-- LAYOUT: flex column -->
+        <div class="container products__inner">
+          <!--ELEMENT: header de sección -->
+          <header class="products__header">
+            <div class="products__titles">
+              <h2 class="products__title">LOS MÁS VENDIDOS</h2>
+              <p class="products__month">MAYO</p>
+            </div>
+            <div class="products__controls">
+              <button
+                class="products__arrow products__arrow--prev"
+                aria-label="Anterior"
+              >
+                &#8249;
+              </button>
+              <button
+                class="products__arrow products__arrow--next"
+                aria-label="Siguiente"
+              >
+                &#8250;
+              </button>
+            </div>
+          </header>
+
+          <!-- ELEMENT: grid -->
+          <div class="products__grid">
+            <!-- BLOCK: card -->
+            <article class="card">
+              <a class="card__link" href="pages/product-music.html">
+                <figure class="card__figure">
+                  <img
+                    class="card__image"
+                    src="img/products/product-music/product-cover.png"
+                    alt="Nombre del álbum CD"
+                  />
+                  <span class="card__badge card__badge--new">Nuevo</span>
+                </figure>
+                <p class="card__title">Nombre del álbum CD</p>
+                <p class="card__artist">Nombre del artista</p>
+                <p class="card__price">$100.000</p>
+              </a>
+            </article>
+
+            <article class="card">
+              <a class="card__link" href="pages/product-music.html">
+                <figure class="card__figure">
+                  <img
+                    class="card__image"
+                    src="img/products/product-music/product-cover.png"
+                    alt="Nombre del álbum CD"
+                  />
+                </figure>
+                <p class="card__title">Nombre del álbum CD</p>
+                <p class="card__artist">Nombre del artista</p>
+                <p class="card__price">$100.000</p>
+              </a>
+            </article>
+
+            <article class="card">
+              <a class="card__link" href="pages/product-music.html">
+                <figure class="card__figure">
+                  <img
+                    class="card__image"
+                    src="img/products/product-music/product-cover.png"
+                    alt="Nombre del álbum CD"
+                  />
+                </figure>
+                <p class="card__title">Nombre del álbum CD</p>
+                <p class="card__artist">Nombre del artista</p>
+                <p class="card__price">$100.000</p>
+              </a>
+            </article>
+
+            <article class="card">
+              <a class="card__link" href="pages/product-music.html">
+                <figure class="card__figure">
+                  <img
+                    class="card__image"
+                    src="img/products/product-music/product-cover.png"
+                    alt="Nombre del álbum CD"
+                  />
+                </figure>
+                <p class="card__title">Nombre del álbum CD</p>
+                <p class="card__artist">Nombre del artista</p>
+                <p class="card__price">$100.000</p>
+              </a>
+            </article>
+          </div>
+
+          <!-- ELEMENT: btn/flex-end -->
+          <a class="products__btn" href="pages/category-music.html">Ver todo</a>
+        </div>
+      </section>
+
+      <!-- =============================
+     BLOCK: featured-artist
+     NOTE: ¡ARREGLAR!
+     ============================= -->
+      <section class="featured-artist">
+        <!-- LAYOUT: grid column -->
+        <div class="container featured-artist__grid">
+          <!-- ELEMENT: imagen -->
+          <figure class="featured-artist__media">
+            <img
+              class="featured-artist__image"
+              src="img/artists/features/artist-featured.png"
+              alt="Foto del artista del mes"
+            />
+          </figure>
+
+          <!-- ELEMENT: texto -->
+          <div class="featured-artist__text">
+            <h2 class="featured-artist__label">Artista del mes</h2>
+            <h3 class="featured-artist__name">Nombre del artista</h3>
+            <p class="featured-artist__bio">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Praesentium maiores reiciendis ab. Est voluptatem natus laudantium
+              neque debitis et error, mollitia exercitationem quisquam!
+            </p>
+            <a class="featured-artist__btn" href="pages/artist.html"
+              >Ver colección</a
+            >
+          </div>
+        </div>
+
+        <!-- ELEMENT: grid -->
+        <div class="container featured-artist__products">
+          <!-- BLOCK: card -->
+          <article class="card card--dark">
+            <a class="card__link" href="pages/product-music.html">
+              <figure class="card__figure">
+                <img
+                  class="card__image"
+                  src="img/products/product-music/product-cover.png"
+                  alt="Nombre del álbum"
+                />
+              </figure>
+              <p class="card__title">Nombre del álbum CD</p>
+              <p class="card__artist">Nombre del artista</p>
+              <p class="card__price">$100.000</p>
+            </a>
+          </article>
+
+          <article class="card card--dark">
+            <a class="card__link" href="pages/product-music.html">
+              <figure class="card__figure">
+                <img
+                  class="card__image"
+                  src="img/products/product-music/product-cover.png"
+                  alt="Nombre del álbum"
+                />
+              </figure>
+              <p class="card__title">Nombre del álbum CD</p>
+              <p class="card__artist">Nombre del artista</p>
+              <p class="card__price">$100.000</p>
+            </a>
+          </article>
+
+          <article class="card card--dark">
+            <a class="card__link" href="pages/product-music.html">
+              <figure class="card__figure">
+                <img
+                  class="card__image"
+                  src="img/products/product-music/product-cover.png"
+                  alt="Nombre del álbum"
+                />
+              </figure>
+              <p class="card__title">Nombre del álbum CD</p>
+              <p class="card__artist">Nombre del artista</p>
+              <p class="card__price">$100.000</p>
+            </a>
+          </article>
+
+          <article class="card card--dark">
+            <a class="card__link" href="pages/product-music.html">
+              <figure class="card__figure">
+                <img
+                  class="card__image"
+                  src="img/products/product-music/product-cover.png"
+                  alt="Nombre del álbum"
+                />
+              </figure>
+              <p class="card__title">Nombre del álbum CD</p>
+              <p class="card__artist">Nombre del artista</p>
+              <p class="card__price">$100.000</p>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- =============================
+     BLOCK: products
+     MODIFIER: --gray (fondo gris)
+     NOTE: convertir en carrusel con JS
+     ============================= -->
+      <section class="products products--gray">
+        <!-- LAYOUT: flex column -->
+        <div class="container products__inner">
+          <!-- ELEMENT: header de sección -->
+          <header class="products__header">
+            <div class="products__title">
+              <p class="products__subtitle">Hecho en Argentina</p>
+              <h2 class="products__title">ARTISTAS NACIONALES</h2>
+            </div>
+            <div class="products__controls">
+              <button
+                class="products__arrow products__arrow--prev"
+                aria-label="Anterior"
+              >
+                &#8249;
+              </button>
+              <button
+                class="products__arrow products__arrow--next"
+                aria-label="Siguiente"
+              >
+                &#8250;
+              </button>
+            </div>
+          </header>
+
+          <!-- ELEMENT: grid -->
+          <div class="products__grid">
+            <!-- BLOCK: card -->
+            <article class="card">
+              <a class="card__link" href="pages/product-music.html">
+                <figure class="card__figure">
+                  <img
+                    class="card__image"
+                    src="img/products/product-music/product-cover.png"
+                    alt="Nombre del álbum CD"
+                  />
+                  <span class="card__badge card__badge--new">Nuevo</span>
+                </figure>
+                <p class="card__title">Nombre del álbum CD</p>
+                <p class="card__artist">Nombre del artista</p>
+                <p class="card__price">$100.000</p>
+              </a>
+            </article>
+
+            <article class="card">
+              <a class="card__link" href="pages/product-music.html">
+                <figure class="card__figure">
+                  <img
+                    class="card__image"
+                    src="img/products/product-music/product-cover.png"
+                    alt="Nombre del álbum CD"
+                  />
+                </figure>
+                <p class="card__title">Nombre del álbum CD</p>
+                <p class="card__artist">Nombre del artista</p>
+                <p class="card__price">$100.000</p>
+              </a>
+            </article>
+
+            <article class="card">
+              <a class="card__link" href="pages/product-music.html">
+                <figure class="card__figure">
+                  <img
+                    class="card__image"
+                    src="img/products/product-music/product-cover.png"
+                    alt="Nombre del álbum CD"
+                  />
+                </figure>
+                <p class="card__title">Nombre del álbum CD</p>
+                <p class="card__artist">Nombre del artista</p>
+                <p class="card__price">$100.000</p>
+              </a>
+            </article>
+
+            <article class="card">
+              <a class="card__link" href="pages/product-music.html">
+                <figure class="card__figure">
+                  <img
+                    class="card__image"
+                    src="img/products/product-music/product-cover.png"
+                    alt="Nombre del álbum CD"
+                  />
+                </figure>
+                <p class="card__title">Nombre del álbum CD</p>
+                <p class="card__artist">Nombre del artista</p>
+                <p class="card__price">$100.000</p>
+              </a>
+            </article>
+          </div>
+
+          <!-- ELEMENT: btn/flex-end -->
+          <a class="products__btn" href="pages/category-music.html">Ver todo</a>
+        </div>
+      </section>
+
+      <!-- =============================
+     BLOCK: banner
+     MODIFIER: --ofertas
+     ============================= -->
+      <section class="banner banner--ofertas">
+        <a class="banner__btn btn" href="pages/category.html">Ver todo</a>
+      </section>
+
+      <!-- =============================
+     BLOCK: products
+     MODIFIER: card--discount
+     NOTA: convertir en carrusel con JS
+     ============================= -->
+      <section class="products">
+        <!-- LAYOUT: flex column-->
+        <div class="container products__inner">
+          <!--ELEMENT: header de sección -->
+          <header class="products__header">
+            <h2 class="products__title">OFERTAS</h2>
+            <div class="products__controls">
+              <button
+                class="products__arrow products__arrow--prev"
+                aria-label="Anterior"
+              >
+                &#8249;
+              </button>
+              <button
+                class="products__arrow products__arrow--next"
+                aria-label="Siguiente"
+              >
+                &#8250;
+              </button>
+            </div>
+          </header>
+
+          <!-- ELEMENT: grid -->
+          <div class="products__grid">
+            <!-- BLOCK: card -->
+            <!-- MODIFIER: --discount (precio tachado)-->
+            <article class="card card--discount">
+              <a class="card__link" href="pages/product-music.html">
+                <figure class="card__figure">
+                  <img
+                    class="card__image"
+                    src="img/products/product-music/product-cover.png"
+                    alt="Nombre del álbum CD"
+                  />
+                  <span class="card__badge card__badge--offer">Oferta</span>
+                </figure>
+                <p class="card__title">Nombre del álbum CD</p>
+                <p class="card__artist">Nombre del artista</p>
+                <p class="card__price">
+                  <del class="card__price-original">$100.000</del>
+                  <span class="card__price-new">$80.000</span>
+                </p>
+              </a>
+            </article>
+
+            <article class="card card--discount">
+              <a class="card__link" href="pages/product-music.html">
+                <figure class="card__figure">
+                  <img
+                    class="card__image"
+                    src="img/products/product-music/product-cover.png"
+                    alt="Nombre del álbum CD"
+                  />
+                </figure>
+                <p class="card__title">Nombre del álbum CD</p>
+                <p class="card__artist">Nombre del artista</p>
+                <p class="card__price">
+                  <del class="card__price-original">$100.000</del>
+                  <span class="card__price-new">$80.000</span>
+                </p>
+              </a>
+            </article>
+
+            <article class="card card--discount">
+              <a class="card__link" href="pages/product-music.html">
+                <figure class="card__figure">
+                  <img
+                    class="card__image"
+                    src="img/products/product-music/product-cover.png"
+                    alt="Nombre del álbum CD"
+                  />
+                </figure>
+                <p class="card__title">Nombre del álbum CD</p>
+                <p class="card__artist">Nombre del artista</p>
+                <p class="card__price">
+                  <del class="card__price-original">$100.000</del>
+                  <span class="card__price-new">$80.000</span>
+                </p>
+              </a>
+            </article>
+
+            <article class="card card--discount">
+              <a class="card__link" href="pages/product-music.html">
+                <figure class="card__figure">
+                  <img
+                    class="card__image"
+                    src="img/products/product-music/product-cover.png"
+                    alt="Nombre del álbum CD"
+                  />
+                </figure>
+                <p class="card__title">Nombre del álbum CD</p>
+                <p class="card__artist">Nombre del artista</p>
+                <p class="card__price">
+                  <del class="card__price-original">$100.000</del>
+                  <span class="card__price-new">$80.000</span>
+                </p>
+              </a>
+            </article>
+          </div>
+          <!-- ELEMENT: btn/flex-end -->
+          <a class="products__btn" href="pages/category-music.html">Ver todo</a>
+        </div>
+      </section>
+
+      <!-- =============================
+     BLOCK: newsletter
+     ============================= -->
+      <section class="newsletter">
+        <!-- LAYOUT: grid -->
+        <div class="container newsletter__grid">
+          <!-- ELEMENT: contenido (texto + form) -->
+          <div class="newsletter__content">
+            <!-- texto -->
+            <div class="newsletter__text">
+              <h2 class="newsletter__title">Suscribite al newsletter</h2>
+              <p class="newsletter__description">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              </p>
+            </div>
+
+            <!-- form -->
+            <form class="newsletter__form">
+              <input
+                class="newsletter__input"
+                type="email"
+                placeholder="Tu email"
+                aria-label="Tu email"
+              />
+              <button class="newsletter__btn btn" type="submit">
+                Suscribirme
+              </button>
+            </form>
+          </div>
+
+          <!-- imagen -->
+          <figure class="newsletter__media">
+            <img
+              class="newsletter__image"
+              src="img/newsletter/newsletter.png"
+              alt="Suscribite al newsletter de Music Store"
+            />
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <!-- =============================
+     BLOCK: footer
+     ============================= -->
+    <footer class="footer">
+      <!-- LAYOUT: flex row justify -->
+      <div class="container footer__inner">
+        <p class="footer__copy">© 2026 Music Store</p>
+        <p class="footer__credit">#26126 Quinteros, Daiana Florencia</p>
+      </div>
+    </footer>
+  </body>
+</html>

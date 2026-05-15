@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product — Music Store</title>
+    <link rel="icon" type="image/svg+xml" href="/img/ui/favicon.svg" />
+    <!-- font family -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Oswald:wght@400;500;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- estilos globales -->
+    <link rel="stylesheet" href="/css/styles.css" />
+    <!-- estilos específicos de esta página -->
+    <link rel="stylesheet" href="/css/product.css" />
+  </head>
+
+  <body>
+    <!-- =============================
+         BLOCK: topbar
+         ============================= -->
+    <div class="topbar">
+      <!-- LAYOUT: flex row-->
+      <div class="container topbar__inner">
+        <!-- ELEMENT: social media -->
+        <div class="topbar__social">
+          <a class="topbar__social-link" href="#" aria-label="Instagram">
+            <img src="/img/ui/icon-instagram.svg" alt="" aria-hidden="true" />
+          </a>
+          <a class="topbar__social-link" href="#" aria-label="Tiktok">
+            <img src="/img/ui/icon-tiktok.svg" alt="" aria-hidden="true" />
+          </a>
+          <a class="topbar__social-link" href="#" aria-label="Facebook">
+            <img src="/img/ui/icon-facebook.svg" alt="" aria-hidden="true" />
+          </a>
+          <a class="topbar__social-link" href="#" aria-label="Whatsapp">
+            <img src="/img/ui/icon-whatsapp.svg" alt="" aria-hidden="true" />
+          </a>
+        </div>
+
+        <!-- ELEMENT: announcements -->
+        <p class="topbar__promo">
+          LOREM IPSUM — <strong>30% OFF</strong> Lorem ipsum dolor sit.
+        </p>
+      </div>
+    </div>
+
+    <!-- =============================
+         BLOCK: header
+         ============================= -->
+    <header class="header">
+      <!-- LAYOUT: flex row -->
+      <div class="container header__inner">
+        <!-- ELEMENT: logo -->
+        <div class="header__logo">
+          <a href="/index.html">
+            <img src="/img/ui/logo.png" alt="Music Store" />
+          </a>
+        </div>
+
+        <!-- ELEMENT: nav -->
+        <nav class="header__nav" aria-label="Navegación principal">
+          <ul class="header__nav-list">
+            <li class="header__nav-item">
+              <a class="header__nav-link" href="#">Música</a>
+            </li>
+            <li class="header__nav-item">
+              <a class="header__nav-link" href="#">Géneros</a>
+            </li>
+            <li class="header__nav-item">
+              <a class="header__nav-link" href="#">Nosotros</a>
+            </li>
+            <li class="header__nav-item">
+              <a class="header__nav-link" href="#">Ayuda</a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- ELEMENT: icons -->
+        <div class="header__icons">
+          <a class="header__icon-link" href="#" aria-label="Buscar">
+            <img src="/img/ui/icon-search.png" alt="" aria-hidden="true" />
+          </a>
+          <a class="header__icon-link" href="#" aria-label="Mi cuenta">
+            <img src="/img/ui/icon-account.png" alt="" aria-hidden="true" />
+          </a>
+          <a class="header__icon-link" href="#" aria-label="Carrito">
+            <img src="/img/ui/icon-shop.png" alt="" aria-hidden="true" />
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+      <!-- =============================
+           BLOCK: category-hero
+           ============================= -->
+      <section class="category-hero">
+        <!-- LAYOUT: flex -->
+        <div class="container category-hero__inner">
+          <!-- ELEMENT: breadcrumb -->
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <ol class="breadcrumb__list">
+              <li class="breadcrumb__item">
+                <a class="breadcrumb__link" href="/index.html">Home</a>
+              </li>
+              <li class="breadcrumb__item breadcrumb__item--active">
+                <span>Nombre del álbum</span>
+              </li>
+            </ol>
+          </nav>
+        </section>
+
+      <!-- =============================
+           BLOCK: product
+           ============================= -->
+      <section class="product">
+        <!-- LAYOUT: grid -->
+        <div class="container product__inner">
+          <!-- ELEMENT: imagen -->
+          <figure class="product__media">
+            <img
+              class="product__image"
+              src="/img/products/product-music/product-cover.png"
+              alt="Nombre del álbum CD"
+            />
+          </figure>
+
+          <!-- ELEMENT: info -->
+          <div class="product__info">
+            <!-- ELEMENT: badges -->
+            <div class="product__badges">
+              <span class="product__badge product__badge--offer">Oferta</span>
+              <span class="product__badge product__badge--limited"
+                >Edición limitada</span
+              >
+            </div>
+
+            <!-- ELEMENT: artista -->
+            <a href="artist.html" class="product__artist">NOMBRE DEL ARTISTA</a>
+
+            <!-- ELEMENT: título -->
+            <h1 class="product__title">Nombre del álbum CD</h1>
+
+            <!-- ELEMENT: precio -->
+            <p class="product__price">$100.000</p>
+
+            <!-- ELEMENT: acciones -->
+            <div class="product__actions">
+              <div class="product__counter">
+                <button class="product__counter-btn" aria-label="Restar">
+                  −
+                </button>
+                <span class="product__counter-value">1</span>
+                <button class="product__counter-btn" aria-label="Sumar">
+                  +
+                </button>
+              </div>
+              <button class="product__cart-btn">Agregar al carrito</button>
+            </div>
+
+            <!-- ELEMENT: accordion -->
+            <div class="product__accordion">
+              <details class="accordion">
+                <summary class="accordion__toggle">Descripción</summary>
+                <div class="accordion__content">
+                  <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. A quibusdam dolorem beatae sunt dolores unde officia eius qui ducimus asperiores obcaecati, tempora soluta aperiam quia alias? Laboriosam temporibus, hic fuga repellat reprehenderit vitae, nobis debitis aliquid dignissimos fugit facere veritatis consectetur autem molestiae! Impedit deleniti in quas explicabo ut? Quo?
+                </div>
+              </details>
+
+              <details class="accordion">
+                <summary class="accordion__toggle">Tracklist</summary>
+                <div class="accordion__content">
+                  <ol class="accordion__tracklist">
+                    <li>Nombre de la canción</li>
+                    <li>Nombre de la canción</li>
+                    <li>Nombre de la canción</li>
+                    <li>Nombre de la canción</li>
+                    <li>Nombre de la canción</li>
+                    <li>Nombre de la canción</li>
+                    <li>Nombre de la canción</li>
+                    <li>Nombre de la canción</li>
+                  </ol>
+                </div>
+              </details>
+
+              <details class="accordion">
+                <summary class="accordion__toggle">
+                  Envíos y devoluciones
+                </summary>
+                <div class="accordion__content">
+                  <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =============================
+           BLOCK: products
+           podría interesarte
+           ============================= -->
+      <section class="products">
+        <!-- LAYOUT: flex column -->
+        <div class="container products__inner">
+          <!-- ELEMENT: header de sección -->
+          <header class="products__header">
+            <div class="products__titles">
+              <h2 class="products__title">Podría interesarte</h2>
+            </div>
+          </header>
+
+          <!-- ELEMENT: grid -->
+          <div class="products__grid">
+            <!-- BLOCK: card -->
+            <article class="card">
+              <a class="card__link" href="product-music.html">
+                <figure class="card__figure">
+                  <img
+                    class="card__image"
+                    src="/img/products/product-music/product-cover.png"
+                    alt="Nombre del álbum"
+                  />
+                </figure>
+                <p class="card__title">Nombre del álbum CD</p>
+                <p class="card__artist">Nombre del artista</p>
+                <p class="card__price">$100.000</p>
+              </a>
+            </article>
+
+            <article class="card">
+              <a class="card__link" href="product-music.html">
+                <figure class="card__figure">
+                  <img
+                    class="card__image"
+                    src="/img/products/product-music/product-cover.png"
+                    alt="Nombre del álbum"
+                  />
+                </figure>
+                <p class="card__title">Nombre del álbum CD</p>
+                <p class="card__artist">Nombre del artista</p>
+                <p class="card__price">$100.000</p>
+              </a>
+            </article>
+
+            <article class="card">
+              <a class="card__link" href="product-music.html">
+                <figure class="card__figure">
+                  <img
+                    class="card__image"
+                    src="/img/products/product-music/product-cover.png"
+                    alt="Nombre del álbum"
+                  />
+                </figure>
+                <p class="card__title">Nombre del álbum CD</p>
+                <p class="card__artist">Nombre del artista</p>
+                <p class="card__price">$100.000</p>
+              </a>
+            </article>
+
+            <article class="card">
+              <a class="card__link" href="product-music.html">
+                <figure class="card__figure">
+                  <img
+                    class="card__image"
+                    src="/img/products/product-music/product-cover.png"
+                    alt="Nombre del álbum"
+                  />
+                </figure>
+                <p class="card__title">Nombre del álbum CD</p>
+                <p class="card__artist">Nombre del artista</p>
+                <p class="card__price">$100.000</p>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =============================
+           BLOCK: newsletter
+           ============================= -->
+      <section class="newsletter">
+        <!-- LAYOUT: grid -->
+        <div class="container newsletter__grid">
+          <!-- ELEMENT: contenido (texto + form)-->
+          <div class="newsletter__content">
+            <!-- texto -->
+            <div class="newsletter__text">
+              <h2 class="newsletter__title">Suscribite al newsletter</h2>
+              <p class="newsletter__description">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              </p>
+            </div>
+
+            <!-- form -->
+            <form class="newsletter__form">
+              <input
+                class="newsletter__input"
+                type="email"
+                placeholder="Tu email"
+                aria-label="Tu email"
+              />
+              <button class="newsletter__btn btn" type="submit">
+                Suscribirme
+              </button>
+            </form>
+          </div>
+
+          <!-- imagen -->
+          <figure class="newsletter__media">
+            <img
+              class="newsletter__image"
+              src="/img/newsletter/newsletter.png"
+              alt="Suscribite al newsletter de Music Store"
+            />
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <!-- =============================
+         BLOCK: footer
+         ============================= -->
+    <footer class="footer">
+      <!-- LAYOUT: flex row justify -->
+      <div class="container footer__inner">
+        <p class="footer__copy">© 2026 Music Store</p>
+        <p class="footer__credit">#26126 Quinteros, Daiana Florencia</p>
+      </div>
+    </footer>
+  </body>
+</html>
